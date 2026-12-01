@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.bak
+*.log
+session_cookies.json
+csrf.txt
+email.txt
+email.txt.bak
+proxy.txt
+proxy.txt.bak
+config/email.json
+config/user_agent.json
+fingerprints/

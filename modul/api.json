@@ -1,0 +1,10 @@
+{
+  "solver_url": "https://y-production-46679fa9.up.railway.app/turnstile",
+  "sitekey": "0x4AAAAAABgSLtXyraMEwR89",
+  "page_url": "https://faucetra.com/dashboard",
+  "timeout_connect": 10,
+  "timeout_read": 180,
+  "max_attempts": 5,
+  "min_token_length": 100,
+  "backoff_base": 5
+}
