@@ -1,19 +1,3 @@
-# ForgetPay - Faucetra Auto Claim Bot
-
-Bot otomatis untuk Faucetra.com: login via email + IconCAPTCHA, klaim DOGE, auto withdraw, dan loop cooldown.
-
-Tampilan terminal live memakai Rich, tanpa log console.
-
-## Fitur
-
-- Login otomatis lewat IconCAPTCHA (parsing SVG)
-- Turnstile solver lewat endpoint Railway (bisa diubah di `modul/api.json`)
-- Klaim faucet + auto withdraw
-- Loop klaim dengan tunggu cooldown otomatis
-- UI live ala multi-account, tanpa panel log
-- Email dan user agent tersimpan di folder `config/`
-- Modul Turnstile terpisah di `modul/forget.py`
-
 ## Install di Termux
 
 ```sh
